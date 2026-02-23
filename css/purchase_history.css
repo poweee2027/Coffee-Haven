@@ -1,0 +1,211 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #f5f5f5;
+  color: #333;
+}
+
+header.header {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 10px 0 40px 0;
+  background-color: #283618;
+  color: #fff;
+  text-align: center;
+}
+
+header .header-left {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+header .logo {
+  width: 200px;
+  height: 200px;
+  margin-bottom: -10px;
+}
+
+header .tixt {
+  font-size: 25px;
+  font-weight: bold;
+  margin-top: -15px;
+}
+
+.back{
+  width: fit-content;
+  margin: 0 auto;
+  margin-top: 30px;
+  margin-bottom: 25px;
+}
+
+.button{
+  background-color: #5A2E0F;
+  padding: 10px 20px;
+  font-size: 16px;
+  border: none;
+  cursor: pointer;
+  border-radius: 14px;
+  text-align: center;
+}
+
+.back a{
+  text-decoration: none;
+  color: white;
+  margin: 10px;
+}
+
+.header h3 {
+  margin: 0;
+  font-size: 1.5rem;
+}
+
+.button:hover {
+  background-color: #3c2f2f;
+}
+
+main {
+  max-width: 900px;
+  margin: 20px auto;
+  background: white;
+  padding: 20px;
+  border-radius: 5px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.title {
+  text-align: center;
+  margin-bottom: 20px;
+  font-size: 24px;
+  color: #283618;
+}
+
+.total-spent {
+  text-align: center;
+  margin: 10px 0;
+  font-size: 18px;
+  color: #333;
+}
+
+.purchase-history table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 20px 0;
+}
+
+.purchase-history table th,
+.purchase-history table td {
+  border: 1px solid #ddd;
+  padding: 10px;
+  text-align: center;
+}
+
+.purchase-history table th {
+  background-color: #f4f4f4;
+}
+
+.purchase-history table tr:nth-child(even) {
+  background-color: #f9f9f9;
+}
+
+.purchase-history .no-orders {
+  text-align: center;
+  font-size: 16px;
+  color: #777;
+}
+
+.purchase-history table td {
+  color: #333;
+}
+
+.total-spent p {
+  font-weight: bold;
+  color: #283618;
+}
+
+@media (max-width: 768px) {
+  .header {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .header h3 {
+    font-size: 1.2rem;
+  }
+
+  .header .button {
+    font-size: 12px;
+    padding: 8px 12px;
+  }
+
+  main {
+    padding: 15px;
+    margin: 15px;
+  }
+
+  .title {
+    font-size: 20px;
+  }
+
+  .total-spent {
+    font-size: 16px;
+  }
+
+  .purchase-history table th,
+  .purchase-history table td {
+    padding: 8px;
+  }
+
+  .purchase-history table {
+    font-size: 14px;
+  }
+}
+
+@media (max-width: 480px) {
+  .header {
+    padding: 10px 0 30px 0;
+    flex-direction: column;
+  }
+
+  .header .logo {
+    height: 30px;
+  }
+
+  .header h3 {
+    font-size: 1rem;
+  }
+
+  .header .button {
+    font-size: 12px;
+    padding: 6px 10px;
+  }
+
+  .header-right{
+    margin-top: 20px;
+  }
+
+  main {
+    padding: 10px;
+    margin: 10px;
+  }
+
+  .title {
+    font-size: 18px;
+  }
+
+  .total-spent {
+    font-size: 14px;
+  }
+
+  .purchase-history table th,
+  .purchase-history table td {
+    padding: 6px;
+  }
+
+  .purchase-history table {
+    font-size: 12px;
+  }
+}

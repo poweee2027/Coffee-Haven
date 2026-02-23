@@ -1,0 +1,107 @@
+body {
+  background-image: url(images/frontbg.jpg);
+  background-size: cover;
+}
+
+/* Header Section */
+.header1 {
+  background-image: url(images/blurr1.jpg);
+  background-size: cover;
+  box-shadow: 0 5px 50px rgba(5, 70, 31, 0.842);
+  color: rgb(255, 255, 255);
+  width: 60%;
+  height: 70%;
+  padding: 260px 100px;
+  border: 2px solid #c17930c8;
+  border-radius: 20px;
+  margin-left: 18%;
+  margin-top: 8%;
+}
+
+.header1 h1 {
+  font-size: 50px;
+  letter-spacing: 3px;
+  line-height: 60px;
+  color: antiquewhite;
+}
+
+.header1 a {
+  margin-left: 10%;
+  border: 2px solid antiquewhite;
+  border-radius: 20px;
+  padding: 10px;
+  color: antiquewhite;
+  text-decoration: none;
+  font-size: 25px;
+  cursor: pointer;
+}
+
+/* Subtext Section */
+.subtext {
+  background-color: rgba(0, 0, 0, 0.644);
+  color: antiquewhite;
+  font-size: 30px;
+  line-height: 50px;
+  letter-spacing: 3px;
+  text-align: center;
+  padding: 80px;
+  margin: 50px;
+  border-radius: 30px;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .header1 {
+      width: 80%;
+      height: auto;
+      padding: 150px 40px;
+      margin-left: 10%;
+      margin-top: 5%;
+  }
+
+  .header1 h1 {
+      font-size: 35px;
+      letter-spacing: 2px;
+      line-height: 45px;
+  }
+
+  .header1 a {
+      font-size: 20px;
+      margin-left: 0;
+      padding: 8px;
+  }
+
+  .subtext {
+      font-size: 24px;
+      padding: 60px;
+      margin: 30px;
+  }
+}
+
+@media (max-width: 480px) {
+  .header1 {
+      width: 90%;
+      height: auto;
+      padding: 120px 20px;
+      margin-left: 5%;
+      margin-top: 5%;
+  }
+
+  .header1 h1 {
+      font-size: 28px;
+      letter-spacing: 2px;
+      line-height: 40px;
+  }
+
+  .header1 a {
+      font-size: 18px;
+      padding: 6px;
+      margin-left: 0;
+  }
+
+  .subtext {
+      font-size: 20px;
+      padding: 50px;
+      margin: 20px;
+  }
+}

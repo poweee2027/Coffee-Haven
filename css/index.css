@@ -1,0 +1,232 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Arial', sans-serif;
+  background-image: url(images/bg2.jpg);
+  background-size: cover;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+  position: relative;
+}
+
+.bakgrawn {
+  background-image: url(images/bg3.jpg);
+  border-radius: 30px;
+  box-shadow: 10px 10px 15px 5px rgba(0, 0, 0, 0.3);
+  padding: 80px;
+}
+
+.container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 20px;
+  padding: 20px;
+  background-color: #283618;
+  border-radius: 10px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.left {
+  max-width: 600px;
+  flex: 1;
+  padding: 20px;
+  background-color: #283618;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.left img {
+  width: 250px;
+}
+.left h1 {
+  color: #fefae0;
+  font-size: 48px;
+  white-space: nowrap;
+}
+
+.left p {
+  font-size: 14px;
+  color: #fefae0;
+  white-space: nowrap;
+}
+
+
+.right {
+  background-color: #fefae0;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  max-width: 500px;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.right input[type="text"],
+.right input[type="password"] {
+  width: 100%;
+  padding: 15px;
+  margin: 10px 0;
+  border: 2px solid #bb9457;
+  border-radius: 8px;
+  font-size: 16px;
+  background-color: #f9f9f9;
+  transition: all 0.3s ease;
+}
+
+.right button {
+  width: 100%;
+  padding: 18px;
+  margin: 10px 0;
+  border: none;
+  border-radius: 8px;
+  font-size: 20px;
+  cursor: pointer;
+  box-sizing: border-box;
+}
+
+.right .login-btn {
+  background-color: #6f4e37;
+  color: white;
+}
+
+.right .login-btn:hover {
+  background-color: #5a3d2a;
+}
+
+.right .forgot-password {
+  display: block;
+  text-align: center;
+  margin: 14px 0;
+  color: #6f4e37;
+  font-size: 18px;
+  text-decoration: none;
+}
+
+.right input,
+.right select {
+  width: 100%;
+  padding: 15px;
+  margin: 10px 0;
+  border: 1px solid #dddfe2;
+  border-radius: 8px;
+  font-size: 16px;
+  background-color: #f9f9f9;
+  transition: all 0.3s ease;
+}
+
+.right input:hover,
+.right select:hover {
+  border-color: #6f4e37;
+}
+
+.right input:focus,
+.right select:focus {
+  border-color: #6f4e37;
+  box-shadow: 0 0 5px rgba(111, 78, 55, 0.5);
+  outline: none;
+}
+
+.create-account-btn {
+  background-color: #d2691e;
+  color: white;
+}
+
+.right .create-account-btn:hover {
+  background-color: #b85c19;
+}
+
+.right form {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+}
+
+.error-container {
+  width: 100%;
+  text-align: center;
+  margin-top: 10px;
+}
+
+.error-message {
+  color: red;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+.logo{
+  margin-bottom: -25px;
+}
+
+@media (max-width: 768px) {
+  .left img {
+    width: 120px;
+    margin: 0 auto;
+  }
+
+  .left h1 {
+    font-size: 36px;
+  }
+
+  .left p {
+    font-size: 14px;
+  }
+
+  .container {
+    padding: 10px;
+  }
+
+  .right {
+    padding: 15px;
+    width: 100%;
+  }
+
+  .right input[type="text"],
+  .right input[type="password"],
+  .right button {
+    font-size: 14px;
+    padding: 12px;
+  }
+
+  .right .forgot-password,
+  .right .create-account-btn {
+    font-size: 14px;
+    margin: 10px 0;
+  }
+}
+
+@media (max-width: 480px) {
+  .left h1 {
+    font-size: 30px;
+  }
+
+  .left p {
+    font-size: 12px;
+  }
+
+  .right input[type="text"],
+  .right input[type="password"],
+  .right button {
+    font-size: 12px;
+    padding: 10px;
+  }
+
+  .right .forgot-password,
+  .right .create-account-btn {
+    font-size: 12px;
+  }
+}
